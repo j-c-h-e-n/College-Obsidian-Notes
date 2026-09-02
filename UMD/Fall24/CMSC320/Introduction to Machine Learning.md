@@ -1,5 +1,5 @@
 We will learn: 
-- [[Fall24/CMSC320/Decision Trees]] 
+- [[Decision Trees]] 
 - Random forests
 - Neural Networks
 - Naive Bayes
