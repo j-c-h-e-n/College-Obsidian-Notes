@@ -1,0 +1,18 @@
+SecureBank has asked your team to build a credit card fraud detection system. During the requirements elicitation phase, you are to identify the stakeholders and define clear success metrics to guarantee your system's success during deployment. Name two key stakeholder groups you would engage, and what kinds of requirements might each emphasize?
+
+- For each stakeholder group you identify, come up with two specific questions you would ask them during the requirements elicitation process.
+- As you design your questions, consider both:
+    - Functional requirements (i.e., What the system must do).
+    - Non-functional requirements (i.e., How the system should perform).
+- Finally, discuss which performance metrics should be prioritized and how these would be justified to different stakeholders. Classify these measures as either online or offline metrics.
+
+
+Two stakeholder groups for our credit card fraud detection system would be the customers that register for credit cards and our internal operations team that handles/maintains our fraud detection systems. The two questions we would ask our clients are:
+1. How would you feel about automated credit card freezing on suspicious transactions? This dives into the level of security as a result of automatic fraudulent transaction detection sensitivity. However, an automatic system needs to carefully balance between convenience such as suspicious transaction approvals and the friction of un-freezing an account
+2. Would you appreciate manual configurations for vendor white-lists and black-lists? This is primarily for corporate clients who want to configure these for fraud detection leniency.
+	
+Our internal operations team also have requirements that need to be fulfilled:
+1. When reviewing flagged transactions, what credit card metrics must be visible on the dashboard? What must be present to properly determine genuine fraud or a false positive? This question allows us to dive into the amount of information that our internal operations teams would want to have when resolving conflicts, picking up tickets, or doing general analysis into customer credit card habits.
+2. What is the maximum system response time for individual components in an end-to-end problem that an investigator can tolerate? This promotes a baseline for system latency, efficiency, and a prioritization of resource allocation so investigators can effectively complete their tasks.
+
+Overall classification accuracy as a offline metric should be prioritized for the external private client that are using our credit cards. Its nature as an inflated statistic can be precisely used as a method to drive customer conversion rates as the traditional retail consumer lack statistical domain knowledge to recognize that accuracy isn't a representative metric. However, for those who require more precise metrics, Precision and Recall may be presented to those who require more information, especially to our business clients. At the very least, Precision and Recall of truly fraudulent transactions should be prioritized as offline metrics for our internal operations team as these inform false positive rates as well as false negative rates, respectively, so they can effectively iterate and improve on our the core goal of our fraud detection systems. However, online metrics such as the number of customer complaints relative to truly fraudulent transactions or a measure of customer patience/success rates through transaction disputes should also be highly regarded as these reveal customer sentiment towards our solutions.
